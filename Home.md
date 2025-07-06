@@ -17,6 +17,7 @@ _As a Receptionist, I would like to be able to:_
 > 1. list view of every patient alphabetically sortable ASC/DES in a table
 
 ### For Resident Doctor (Taha)
+**todo**
 
 ### For Doctor (Nabil + Andre)
 
@@ -42,7 +43,10 @@ _As a Doctor, I would like to be able to:_
 > 1. fill an exportable/immutable discharge form for a patient
 
 ### For Nurse (Qutaiba)
+**todo**
 
 ### For Lab/Radio tech (Mohammad)
+**todo**
 
 ### For Admin (Qutaiba)
+**todo**
